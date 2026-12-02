@@ -1,0 +1,36 @@
+=== PHYSICAL PLAN (totals) ===
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Sort [readmitted#4 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(readmitted#4 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=18]
+      +- HashAggregate(keys=[readmitted#4], functions=[count(1)])
+         +- Exchange hashpartitioning(readmitted#4, 200), ENSURE_REQUIREMENTS, [plan_id=15]
+            +- HashAggregate(keys=[readmitted#4], functions=[partial_count(1)])
+               +- FileScan csv [readmitted#4] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/user/codespace/chapter2-lab2/curated/encounters...., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<readmitted:string>
+
+
+=== READMISSION TOTALS ===
++----------+-----+
+|readmitted|count|
++----------+-----+
+|<30       |11357|
+|>30       |35545|
+|NO        |54864|
++----------+-----+
+
+=== PARQUET READBACK BY AGE ===
++--------+----------+---------+-----+
+|age     |encounters|mean_stay|early|
++--------+----------+---------+-----+
+|[0-10)  |161       |2.5466   |3    |
+|[10-20) |691       |3.191    |40   |
+|[20-30) |1657      |3.5649   |236  |
+|[30-40) |3775      |3.7997   |424  |
+|[40-50) |9685      |4.0396   |1027 |
+|[50-60) |17256     |4.1258   |1668 |
+|[60-70) |22483     |4.3822   |2502 |
+|[70-80) |26068     |4.5909   |3069 |
+|[80-90) |17197     |4.8086   |2078 |
+|[90-100)|2793      |4.7558   |310  |
++--------+----------+---------+-----+
+
