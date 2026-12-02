@@ -1,0 +1,61 @@
++----------------------+
+|      partition       |
++----------------------+
+| age_partition=60-69  |
+| age_partition=70-79  |
++----------------------+
++------------+
+| cnt_60_69  |
++------------+
+| 22483      |
++------------+
++----------------------------------------------------+
+|                      Explain                       |
++----------------------------------------------------+
+| Plan optimized by CBO.                             |
+|                                                    |
+| Vertex dependency in root stage                    |
+| Reducer 2 <- Map 1 (CUSTOM_SIMPLE_EDGE)            |
+|                                                    |
+| Stage-0                                            |
+|   Fetch Operator                                   |
+|     limit:-1                                       |
+|     Stage-1                                        |
+|       Reducer 2 vectorized                         |
+|       File Output Operator [FS_13]                 |
+|         Group By Operator [GBY_12] (rows=1 width=8) |
+|           Output:["_col0"],aggregations:["count(VALUE._col0)"] |
+|         <-Map 1 [CUSTOM_SIMPLE_EDGE] vectorized    |
+|           PARTITION_ONLY_SHUFFLE [RS_11]           |
+|             Group By Operator [GBY_10] (rows=1 width=8) |
+|               Output:["_col0"],aggregations:["count()"] |
+|               Select Operator [SEL_9] (rows=12626 width=800) |
+|                 TableScan [TS_0] (rows=12626 width=800) |
+|                   default@lab2_age_partitioned,lab2_age_partitioned,Tbl:PARTIAL,Col:COMPLETE |
+|                                                    |
++----------------------------------------------------+
++----------------------------------------------------+
+|                      Explain                       |
++----------------------------------------------------+
+| Plan optimized by CBO.                             |
+|                                                    |
+| Vertex dependency in root stage                    |
+| Reducer 2 <- Map 1 (CUSTOM_SIMPLE_EDGE)            |
+|                                                    |
+| Stage-0                                            |
+|   Fetch Operator                                   |
+|     limit:-1                                       |
+|     Stage-1                                        |
+|       Reducer 2 vectorized                         |
+|       File Output Operator [FS_11]                 |
+|         Group By Operator [GBY_10] (rows=1 width=8) |
+|           Output:["_col0"],aggregations:["count(VALUE._col0)"] |
+|         <-Map 1 [CUSTOM_SIMPLE_EDGE] vectorized    |
+|           PARTITION_ONLY_SHUFFLE [RS_9]            |
+|             Group By Operator [GBY_8] (rows=1 width=8) |
+|               Output:["_col0"],aggregations:["count()"] |
+|               Select Operator [SEL_7] (rows=27320 width=800) |
+|                 TableScan [TS_0] (rows=27320 width=800) |
+|                   default@lab2_age_partitioned,lab2_age_partitioned,Tbl:PARTIAL,Col:COMPLETE |
+|                                                    |
++----------------------------------------------------+
