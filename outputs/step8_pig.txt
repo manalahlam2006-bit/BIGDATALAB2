@@ -1,0 +1,6 @@
+2026-12-02 15:12:59,362 INFO  [main] pig.ExecTypeProvider (ExecTypeProvider.java:selectExecType(41)) - Trying ExecType : LOCAL
+2026-12-02 15:12:59,366 INFO  [main] pig.ExecTypeProvider (ExecTypeProvider.java:selectExecType(43)) - Picked LOCAL as the ExecType
+groups: {group: chararray,rows: {(eid: chararray,patient: chararray,age: chararray,stay: int,readmitted: chararray,specialty: chararray)}}
+(<30,11357)
+(>30,35545)
+(NO,54864)
