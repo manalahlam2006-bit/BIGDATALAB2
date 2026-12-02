@@ -1,0 +1,9 @@
+Total Nodes:0
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+drwxr-xr-x   - codespace supergroup          0 2026-12-02 08:25 /user/codespace/chapter2-lab2/curated
+-rw-r--r--   1 codespace supergroup    4551536 2026-12-02 08:25 /user/codespace/chapter2-lab2/curated/encounters.tsv
+drwxr-xr-x   - codespace supergroup          0 2026-12-02 08:25 /user/codespace/chapter2-lab2/raw
+-rw-r--r--   1 codespace supergroup   19159383 2026-12-02 08:25 /user/codespace/chapter2-lab2/raw/diabetic_data.csv
+<30	11357
+>30	35545
+NO	54864

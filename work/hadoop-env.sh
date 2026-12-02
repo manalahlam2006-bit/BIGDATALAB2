@@ -1,0 +1,5 @@
+export JAVA_HOME="/usr/lib/jvm/java-1.17.0-openjdk-amd64"
+export HADOOP_HOME="/workspaces/BIGDATALAB2/work/tools/hadoop-3.5.0"
+export HADOOP_CONF_DIR="$HADOOP_HOME/etc/hadoop"
+export HADOOP_MAPRED_HOME="$HADOOP_HOME"
+export PATH="$JAVA_HOME/bin:$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH"

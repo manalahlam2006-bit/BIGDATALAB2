@@ -1,0 +1,5 @@
+*.tar.gz
+*.zip
+*.csv
+work/tools/
+work/downloads/

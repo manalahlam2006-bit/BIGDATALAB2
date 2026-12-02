@@ -1,0 +1,16 @@
+=== BY READMITTED ===
+<30	encounters=11357	avg_days=4.7682
+>30	encounters=35545	avg_days=4.4955
+NO	encounters=54864	avg_days=4.2544
+
+=== BY AGE ===
+[0-10)	encounters=161	avg_days=2.5466	lt30_pct=1.86%
+[10-20)	encounters=691	avg_days=3.191	lt30_pct=5.79%
+[20-30)	encounters=1657	avg_days=3.5649	lt30_pct=14.24%
+[30-40)	encounters=3775	avg_days=3.7997	lt30_pct=11.23%
+[40-50)	encounters=9685	avg_days=4.0396	lt30_pct=10.6%
+[50-60)	encounters=17256	avg_days=4.1258	lt30_pct=9.67%
+[60-70)	encounters=22483	avg_days=4.3822	lt30_pct=11.13%
+[70-80)	encounters=26068	avg_days=4.5909	lt30_pct=11.77%
+[80-90)	encounters=17197	avg_days=4.8086	lt30_pct=12.08%
+[90-100)	encounters=2793	avg_days=4.7558	lt30_pct=11.1%

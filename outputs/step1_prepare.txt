@@ -1,0 +1,4 @@
+Encounters: 101766
+Readmission: {'<30': 11357, '>30': 35545, 'NO': 54864}
+Missing counts (?): {'weight': 98569, 'payer_code': 40256, 'medical_specialty': 49949}
+101766 encounters.tsv
